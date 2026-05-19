@@ -1,0 +1,23 @@
+# Core runtime dependencies (pinned for reproducibility)
+typer[all]>=0.12,<1.0
+rich>=13.7,<14.0
+textual>=0.61,<1.0
+readchar>=4.0,<5.0
+
+# AST parsing
+tree-sitter>=0.22,<1.0
+tree-sitter-python>=0.21
+tree-sitter-typescript>=0.21
+tree-sitter-javascript>=0.21
+tree-sitter-java>=0.21
+
+# Graph algorithms
+networkx>=3.3,<4.0
+
+# LLM
+anthropic>=0.28,<1.0
+
+# Dev / test
+pytest>=8.2
+pytest-cov>=5.0
+ruff>=0.4
